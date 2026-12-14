@@ -270,7 +270,7 @@ Smysl je čistě praktický: u akutních zásahů není čas na volbu; u pracovn
 - *Komentované ustanovení:* § 30 odst. 1 — právo dorozumívat se způsobem a prostředky, které si pacient sám zvolí, včetně tlumočení druhou osobou.
 - *Související ustanovení téhož zákona:* § 31 (srozumitelná informace), § 34 odst. 1 písm. b) (informovanost jako podmínka platného souhlasu).
 - *Související předpisy:* zákon č. 155/1998 Sb., o komunikačních systémech neslyšících a hluchoslepých osob; čl. 9 Úmluvy o právech osob se zdravotním postižením (sdělení č. 10/2010 Sb. m. s.).
-- *Judikatura:* obecná zásada, že důkazní břemeno o srozumitelném poučení nese poskytovatel (NS sp. zn. 25 Cdo 2046/2008 — analogicky k § 31); informovaný souhlas bez porozumění je neplatný.
+- *Judikatura:* obecná zásada, že důkazní břemeno o srozumitelném poučení nese poskytovatel (srov. NS sp. zn. 25 Cdo 3100/2021 — písemný formulář je především důkazním prostředkem poskytovatele a nenahradí srozumitelné ústní poučení; analogicky k § 31); informovaný souhlas bez porozumění je neplatný.
 
 **4. Subsumpce.** Pacientka uplatnila právo zvolit si dorozumívací prostředek (tlumočení znakového jazyka). Poskytovatel jej nahradil prostředkem, který pacientka neovládá v dostatečné míře. Tím nebyla splněna podmínka srozumitelnosti podle § 30 odst. 1 a navazující informovanosti podle § 31, takže souhlas podle § 34 odst. 1 písm. b) je vadný.
 
@@ -344,7 +344,7 @@ Smysl je čistě praktický: u akutních zásahů není čas na volbu; u pracovn
 
 #### Srozumitelnost — pacient, ne lékař, je adresátem
 
-Standard srozumitelnosti je **objektivní z hlediska průměrného pacienta**, nikoli z hlediska medicínské obce. Lékař musí přizpůsobit slovník, vyhnout se latinismům a žargonu, ověřit, že pacient skutečně pochopil. NS ČR (sp. zn. 25 Cdo 2046/2008) zdůraznil, že **důkazní břemeno** o náležitém poučení pacienta nese poskytovatel: zápis ve zdravotnické dokumentaci je nezbytný (odst. 3 in fine), ale **nestačí stručná formule** „pacient byl řádně poučen". Doporučuje se zaznamenat **co konkrétně** bylo sděleno.
+Standard srozumitelnosti je **objektivní z hlediska průměrného pacienta**, nikoli z hlediska medicínské obce. Lékař musí přizpůsobit slovník, vyhnout se latinismům a žargonu, ověřit, že pacient skutečně pochopil. NS ČR (rozsudek sp. zn. 25 Cdo 3100/2021) zdůraznil, že písemné zachycení poučení slouží poskytovateli zejména jako **důkazní prostředek** a formulář nemůže plně nahradit ústní rozhovor s pacientem: zápis ve zdravotnické dokumentaci je nezbytný (odst. 3 in fine), ale **nestačí**, aby pacient pouze podepsal (standardizovaný) předtisk. Doporučuje se zaznamenat **co konkrétně** bylo sděleno.
 
 #### Rozsah informace (odst. 2) — šest obligatorních složek
 
@@ -385,7 +385,7 @@ Odst. 6 je důležitým prolomením mlčenlivosti: poskytovatel je **oprávněn*
 - *Komentované ustanovení:* § 31 odst. 1 a 2 — srozumitelná informace v dostatečném rozsahu, včetně rizik [písm. b)] a alternativ [písm. c)]; odst. 3 (záznam o podání informace).
 - *Související ustanovení téhož zákona:* § 34 odst. 1 písm. b) (informovanost jako podmínka souhlasu), § 28 odst. 2 (lege artis).
 - *Související předpisy:* čl. 5 Úmluvy o biomedicíně (sdělení č. 96/2001 Sb. m. s.), § 2901 a násl. OZ (odpovědnost za újmu).
-- *Judikatura:* NS sp. zn. 25 Cdo 2046/2008 — důkazní břemeno o náležitém poučení nese poskytovatel; stručná formule „pacient byl řádně poučen" nestačí, je třeba zaznamenat co konkrétně bylo sděleno.
+- *Judikatura:* NS sp. zn. 25 Cdo 3100/2021 — stěžejní je ústní poučení, písemný formulář má jen doplňkovou funkci (a je důkazním prostředkem poskytovatele); pouhý podpis předtisku nestačí, je třeba zaznamenat co konkrétně bylo sděleno.
 
 **4. Subsumpce.** Povinnost podle § 31 odst. 2 písm. b) zahrnuje sdělení i méně pravděpodobných, ale závažných rizik. Pouhá obecná formule v dokumentaci neprokazuje, že konkrétní riziko bylo sděleno. Důkazní břemeno tíží poskytovatele; nesplní-li je, hledí se na poučení jako na nedostatečné.
 
