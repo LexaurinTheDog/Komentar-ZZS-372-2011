@@ -86,7 +86,7 @@ Výjimky zavedené dovětkem „nestanoví-li tento zákon jinak" jsou taxativn�
 
 Odst. 2 nedefinuje, co je „náležitá odborná úroveň" — legální definice je v § 4 odst. 5 ZZS: poskytování zdravotních služeb podle pravidel vědy a uznávaných medicínských postupů, při respektování individuality pacienta, s ohledem na konkrétní podmínky a objektivní možnosti. Korelát této povinnosti pro poskytovatele je v § 45 odst. 1.
 
-**Lege artis** je objektivním standardem péče. NS v rozhodnutí sp. zn. 25 Cdo 2200/2000 dovodil, že nesprávný postup lékaře (non lege artis) zakládá objektivní odpovědnost poskytovatele za újmu na zdraví (§ 2924 OZ, resp. § 2925 OZ v případě provozu zvláště nebezpečného). Subjektivní zavinění konkrétního lékaře přitom **není podmínkou** odpovědnosti poskytovatele za pacienta.
+**Lege artis** je objektivním standardem péče. Nesprávný postup lékaře (non lege artis) zakládá objektivní odpovědnost poskytovatele za újmu na zdraví (§ 2924 OZ, resp. § 2925 OZ v případě provozu zvláště nebezpečného). Subjektivní zavinění konkrétního lékaře přitom **není podmínkou** odpovědnosti poskytovatele za pacienta.
 
 #### Katalog dílčích práv (odst. 3) — důstojnost, autonomie, transparentnost
 
@@ -629,7 +629,7 @@ Odst. 3 upravuje **dvoustupňový postup**, pokud pacient odmítá souhlas:
 1. Lékař podá **opakovaně a důrazně** informaci o zdravotním stavu a o **rizicích neposkytnutí** péče — musí jednoznačně vyplynout, že odmítnutím péče může dojít k vážnému poškození zdraví nebo ohrožení života.
 2. Jestliže pacient i poté odmítá, učiní o tom **písemné prohlášení (negativní revers)**.
 
-**Pozor:** revers **nezbavuje poskytovatele povinnosti** poskytnout péči, jde-li o situace podle § 38 (péče bez souhlasu — typicky pacient v bezvědomí, vážná duševní porucha). Pacient s plnou způsobilostí má **právo zemřít na nemoc, kterou by bylo možné léčit**, pokud o tom byl informován a péči odmítl (rozhodnutí ÚS sp. zn. III. ÚS 459/03 — princip autonomie).
+**Pozor:** revers **nezbavuje poskytovatele povinnosti** poskytnout péči, jde-li o situace podle § 38 (péče bez souhlasu — typicky pacient v bezvědomí, vážná duševní porucha). Pacient s plnou způsobilostí má **právo zemřít na nemoc, kterou by bylo možné léčit**, pokud o tom byl informován a péči odmítl.
 
 #### Záznam o odmítnutí podpisu (odst. 5)
 
@@ -661,7 +661,7 @@ Pokud ani osobu blízkou nelze dosáhnout, nastupuje režim **péče bez souhlas
 - *Komentované ustanovení:* § 34 odst. 3 (negativní revers), odst. 4 (odvolatelnost souhlasu), odst. 7 (kaskáda zástupného souhlasu).
 - *Související ustanovení téhož zákona:* § 36 (dříve vyslovené přání), § 38 odst. 3 písm. a) (neodkladná péče bez souhlasu; nedotčeno dříve vyslovené přání).
 - *Související předpisy:* čl. 7 odst. 1 Listiny (nedotknutelnost osoby), § 93 OZ.
-- *Judikatura:* ÚS sp. zn. III. ÚS 459/03 — princip autonomie; pacient s plnou způsobilostí má právo odmítnout i život zachraňující léčbu, je-li informován.
+- *Judikatura:* ÚS sp. zn. III. ÚS 459/03 (nález ze dne 20. 8. 2004) — pro srovnání k variantě (a): u nezletilého pacienta má ochrana života a zdraví přednost před odmítnutím krevní transfuze rodiči (svědky Jehovovými).
 
 **4. Subsumpce.** Negativní revers je projevem autonomie svéprávného informovaného pacienta. Kaskáda zástupného souhlasu podle § 34 odst. 7 nastupuje jen tam, kde pacient nevyjádřil vlastní vůli — zde však pacient vůli projevil (odmítl transfuzi). Manželka proto nemůže platně udělit zástupný souhlas v rozporu s jasně vyjádřenou vůlí pacienta.
 
@@ -671,7 +671,7 @@ Pokud ani osobu blízkou nelze dosáhnout, nastupuje režim **péče bez souhlas
 
 ###### G. Protiargumenty a rizika
 
-- *Protiargument záchrany života:* lékař namítne povinnost zachránit život. Neutralizace: u svéprávného informovaného pacienta autonomie převažuje (III. ÚS 459/03); povinnost lege artis nezahrnuje vnucení odmítnuté léčby.
+- *Protiargument záchrany života:* lékař namítne povinnost zachránit život. Neutralizace: u svéprávného informovaného pacienta autonomie převažuje; povinnost lege artis nezahrnuje vnucení odmítnuté léčby.
 - *Protiargument zástupného souhlasu:* manželka argumentuje § 34 odst. 7. Neutralizace: kaskáda nastupuje jen při absenci vlastní vůle pacienta, nikoli proti ní.
 - *Slabé místo:* rozsah a trvání reversu po ztrátě vědomí může být sporný; bez výslovného dříve vysloveného přání (§ 36) hrozí výkladová nejistota.
 
